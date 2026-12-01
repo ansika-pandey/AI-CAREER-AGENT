@@ -17,6 +17,11 @@ re-plans automatically when the student falls behind or moves faster.
 🎥 Demo video: https://drive.google.com/file/d/1mLEnARBx5sQGefR4MrYRTFJtkMxgKKCy/view?usp=drivesdk
 🌐 Live app: https://ai-career-agent-gag9vhglxtlmmxelx38mcb.streamlit.app/
 
+> ⚠️ **Note:** This app is hosted on Streamlit Community Cloud's free tier, which puts apps
+> to sleep after about 12 hours without visitors. If you see a "gone to sleep" page, click
+> **"Yes, get this app back up!"** and wait about 1 minute. The full working demo is also
+> shown in the demo video above.
+
 ## Features
 - **Profile onboarding:** education, year, interests and skill self-ratings (1-5)
 - **Career exploration:** AI-recommended career paths with match % and next steps
