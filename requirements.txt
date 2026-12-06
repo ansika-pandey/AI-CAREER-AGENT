@@ -1,0 +1,5 @@
+streamlit>=1.40
+groq
+python-dotenv
+pandas
+google-cloud-firestore
