@@ -6,7 +6,7 @@ tracks progress, re-plans adaptively, and lets students download or share their 
 
 ## Demo
 🎥 Demo video: PASTE_GOOGLE_DRIVE_LINK
-🌐 Live app: PASTE_CLOUD_RUN_LINK
+🌐 Live app: https://ai-career-agent-yhu3anda7df27642pz9mwi.streamlit.app/
 
 ## Features
 - **Accounts with saved progress** (username + PIN). Data survives refreshes (Firestore).
