@@ -1,76 +1,53 @@
-# AI-CAREER-AGENT
-CareerCompass AI is an AI-powered career guidance platform that helps students discover suitable career paths, identify skill gaps, generate personalized learning roadmaps, explore project ideas, track progress, and prepare for interviews using AI.
 # 🧭 CareerCompass AI - AI-Powered Career Development Platform
 
-## Problem
-Many students struggle to choose a technology career, know which skills to build,
-and tell whether they are making real progress. Generic roadmaps and scattered
-advice leave them without a clear, personal direction.
-
-## Solution
-CareerCompass AI is a personalised career companion. It takes a student's background,
-skills and interests, then recommends career paths, finds skill gaps, builds a
-week-by-week learning roadmap, suggests portfolio projects, tracks progress, and
-re-plans automatically when the student falls behind or moves faster.
+An AI career companion for students. It recommends careers, verifies skills with quizzes,
+matches the student against real job postings, builds a personalised week-by-week roadmap,
+tracks progress, re-plans adaptively, and lets students download or share their plan.
 
 ## Demo
-🎥 Demo video: https://drive.google.com/file/d/1mLEnARBx5sQGefR4MrYRTFJtkMxgKKCy/view?usp=drivesdk
-🌐 Live app: https://ai-career-agent-gag9vhglxtlmmxelx38mcb.streamlit.app/
-
-> ⚠️ **Note:** This app is hosted on Streamlit Community Cloud's free tier, which puts apps
-> to sleep after about 12 hours without visitors. If you see a "gone to sleep" page, click
-> **"Yes, get this app back up!"** and wait about 1 minute. The full working demo is also
-> shown in the demo video above.
+🎥 Demo video: PASTE_GOOGLE_DRIVE_LINK
+🌐 Live app: PASTE_CLOUD_RUN_LINK
 
 ## Features
-- **Profile onboarding:** education, year, interests and skill self-ratings (1-5)
-- **Career exploration:** AI-recommended career paths with match % and next steps
-- **Skill gap analysis:** current vs required level per skill, with a chart
-- **Personalised roadmap:** phases, tasks and milestones based on hours per week and timeline
-- **Project recommendations:** beginner, intermediate and advanced portfolio projects
-- **Progress dashboard:** task completion, per-phase progress and a skill readiness score
-- **Adaptive re-planning:** the AI rebuilds the remaining plan from completed tasks and student feedback
-- **Interview prep:** role-specific questions with AI feedback on the student's answers
-- **AI career coach:** chat that knows the student's profile, target role and progress
-
-## How AI is Used
-Every recommendation is generated from the individual student's profile, not from fixed templates:
-1. Career paths are matched to the student's interests and skills.
-2. Skill gaps are scored (current vs required level) for the chosen target role.
-3. The roadmap is written in phases, in parallel, to fit the student's weekly hours and timeline.
-4. The re-plan feature reads completed and pending tasks plus feedback, then adjusts the plan.
-5. Interview feedback and the coach respond to the student's own answers and progress.
-
-Structured JSON output from the model drives the charts, cards and checklists in the interface.
+- **Accounts with saved progress** (username + PIN). Data survives refreshes (Firestore).
+- **Resume import** - paste a resume and the profile fills itself in.
+- **Company-type mode** - product / service / startup / research advice changes every output.
+- **Career paths** with match % and next steps.
+- **Job match** - paste a job description to get a match %, missing skills and resume tips.
+- **Skill gap analysis** with a current-vs-required chart.
+- **Verified skill quiz** - AI-written MCQs compare your self-rating with real performance.
+- **Personalised roadmap** based on hours per week and timeline, with a task checklist.
+- **Download and share** - Markdown, printable HTML (save as PDF), public share link, WhatsApp, email.
+- **Progress dashboard** - tasks, readiness score, verified skills, interview average.
+- **Adaptive re-plan** from completed tasks and student feedback.
+- **Interview prep with scoring** - every answer gets a 0-10 score and a better sample answer.
+- **AI coach** chat that knows the student's profile and progress.
 
 ## Tech Stack
-- Python
-- Streamlit (web interface)
-- Pandas (data and charts)
-- python-dotenv (local configuration)
-- Groq API with the Groq Python SDK (`groq`)
+Python, Streamlit, Pandas, Groq API (`openai/gpt-oss-20b`), Google Cloud Firestore, Docker, Google Cloud Run.
 
 ## AI Tools Used
-- **Groq API** - model: `openai/gpt-oss-20b` - used for career recommendations, skill gap
-  analysis, roadmap generation, project suggestions, interview questions and feedback,
-  and the AI coach.
-
-## Setup
-1. Clone this repository:
-   `git clone <your-repo-url>` and open the folder
-2. Install dependencies:
-   `pip install -r requirements.txt`
-3. Get a free API key from https://console.groq.com
-4. Create a `.env` file in the project folder:
-   `GROQ_API_KEY=your_key_here`
-5. Run the app:
-   `streamlit run app.py`
-
-## Deployment
-Deployed on Streamlit Community Cloud. The API key is stored in the app's Secrets
-setting as `GROQ_API_KEY`, never in the repository.
+- **Groq API** - model `openai/gpt-oss-20b` for every AI feature above.
 
 ## Project Structure
-- `app.py` - the full application
-- `requirements.txt` - Python dependencies
-- `.gitignore` - keeps `.env` and secrets out of the repository
+```
+app.py            entry point: login, menu, autosave
+core/
+  ai.py           Groq calls, retries, parallel requests, caching
+  prompts.py      all AI instructions
+  planner.py      parallel roadmap builder
+  state.py        session memory, autosave, profile text
+  storage.py      local JSON or Firestore (accounts, progress, share links)
+  share.py        Markdown / HTML export, WhatsApp and email links
+views/            one file per page
+Dockerfile        container for Cloud Run
+```
+
+## Run locally
+1. `pip install -r requirements.txt`
+2. Copy `.env.example` to `.env` and set `GROQ_API_KEY` (keep `STORAGE_BACKEND=local`).
+3. `streamlit run app.py`
+
+## Deploy on Google Cloud Run
+See the step-by-step commands in the project guide (Firestore database + `gcloud run deploy`).
+The API key is passed as an environment variable and is never stored in the repository.
