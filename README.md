@@ -4,8 +4,8 @@ An AI career companion for students. It recommends careers, verifies skills with
 matches the student against real job postings, builds a personalised week-by-week roadmap,
 tracks progress, re-plans adaptively, and lets students download or share their plan.
 
-## Demo
-🎥 Demo video: PASTE_GOOGLE_DRIVE_LINK
+## App link
+
 🌐 Live app: https://ai-career-agent-yhu3anda7df27642pz9mwi.streamlit.app/
 
 ## Features
