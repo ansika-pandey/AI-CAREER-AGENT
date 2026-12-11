@@ -4,8 +4,7 @@ An AI career companion for students. It recommends careers, verifies skills with
 matches the student against real job postings, builds a personalised week-by-week roadmap,
 tracks progress, re-plans adaptively, and lets students download or share their plan.
 
-## Demo
-🎥 Demo video: PASTE_GOOGLE_DRIVE_LINK
+## Live app
 🌐 Live app: PASTE_STREAMLIT_LINK
 
 > The app runs on Streamlit Community Cloud's free tier. If you see a "gone to sleep" page,
@@ -35,23 +34,5 @@ views/            one file per page (profile, quiz, roadmap, admin, feedback, ..
 scripts/keep_awake.py + .github/workflows/keep_awake.yml   keeps the free app from sleeping
 ```
 
-## Run locally
-1. `pip install -r requirements.txt`
-2. Copy `.env.example` to `.env`, set `GROQ_API_KEY` (keep `STORAGE_BACKEND=local`).
-3. `streamlit run app.py`
 
-## Deploy on Streamlit Community Cloud (no card needed)
-In the app's **Settings -> Secrets** add (use the exact `'''` quotes for the JSON):
-```
-GROQ_API_KEY = "gsk_..."
-STORAGE_BACKEND = "firestore"
-ADMIN_USERNAME = "your_username"
-ADMIN_PASSWORD = "a-strong-password"
-BREVO_API_KEY = "xkeysib-..."
-EMAIL_SENDER = "address-verified-in-brevo@example.com"
-FEEDBACK_NOTIFY_EMAIL = "your-own-address@example.com"
-FIREBASE_SERVICE_ACCOUNT = '''
-{ ...contents of the Firebase service-account JSON file... }
-'''
-```
-Keys are never stored in the repository.
+
