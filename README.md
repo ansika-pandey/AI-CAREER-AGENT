@@ -5,7 +5,7 @@ matches the student against real job postings, builds a personalised week-by-wee
 tracks progress, re-plans adaptively, and lets students download or share their plan.
 
 ## Live app
-🌐 Live app: PASTE_STREAMLIT_LINK
+🌐 Live app: https://ai-career-agent-cenxcbvtw44yag9z8fz58m.streamlit.app/
 
 > The app runs on Streamlit Community Cloud's free tier. If you see a "gone to sleep" page,
 > click **"Yes, get this app back up!"** and wait about a minute.
