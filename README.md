@@ -7,7 +7,6 @@ courses or livelihoods exist, whether they are eligible, or what the next step i
 them a personal, step-by-step path in simple language (English, Hindi or Marathi) that works on a phone browser.
 
 ## Demo
-🎥 Demo video: PASTE_LINK
 🌐 Live app: https://ai-career-agent-wxthgcvvwq3uhb7jdsgyjk.streamlit.app/
 
 ## What a student can do
