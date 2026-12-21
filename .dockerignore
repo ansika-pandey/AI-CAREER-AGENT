@@ -1,0 +1,8 @@
+.env
+.git
+__pycache__/
+*.pyc
+local_db.json
+venv/
+.venv/
+README.md
