@@ -8,7 +8,7 @@ them a personal, step-by-step path in simple language (English, Hindi or Marathi
 
 ## Demo
 🎥 Demo video: PASTE_LINK
-🌐 Live app: PASTE_LINK
+🌐 Live app: https://ai-career-agent-wxthgcvvwq3uhb7jdsgyjk.streamlit.app/
 
 ## What a student can do
 1. **Create a profile** that starts from where they really are: 10th pass, 11th-12th, 12th pass, diploma/ITI, bachelor's or higher,
