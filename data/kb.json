@@ -1,0 +1,3870 @@
+{
+ "meta": {
+  "reviewed": "December 2026",
+  "note": "Curated guide for stable facts. Dates, vacancies, cutoffs and notifications are fetched live."
+ },
+ "interests": {
+  "tech": "Computers & technology",
+  "health": "Health, medicine & caring",
+  "teach": "Teaching & training",
+  "agri": "Farming, animals & agriculture",
+  "defence": "Army, Navy, Air Force & police",
+  "bank": "Banking, money & accounts",
+  "govt": "Government & public service",
+  "design": "Art, design & creativity",
+  "biz": "Business & own work",
+  "law": "Law & justice",
+  "mind": "Psychology & counselling",
+  "sports": "Sports & fitness",
+  "media": "Media, writing & communication",
+  "hosp": "Travel, hotels & food",
+  "trade": "Working with hands (electrical, repair, building)",
+  "science": "Science & research",
+  "social": "Helping people & social work"
+ },
+ "skills": [
+  "Basic maths & arithmetic",
+  "Reasoning & aptitude",
+  "General awareness / current affairs",
+  "English reading & writing",
+  "Spoken English",
+  "Hindi / regional language writing",
+  "General science",
+  "Physics & maths (12th level)",
+  "Biology & chemistry (12th level)",
+  "Accounting basics",
+  "Statistics basics",
+  "Computer basics",
+  "MS Office / typing",
+  "Internet & smartphone skills",
+  "Programming (Python/Java/C)",
+  "Web development",
+  "Data analysis (Excel/SQL)",
+  "Digital marketing",
+  "Video / photo editing",
+  "Electrical wiring & safety",
+  "Mechanical / fitting / welding",
+  "Mobile & electronics repair",
+  "Solar / renewable basics",
+  "Driving",
+  "Tailoring & stitching",
+  "Cooking & food handling",
+  "Farming practices",
+  "Animal care",
+  "Beauty & grooming",
+  "Carpentry / construction",
+  "Communication & confidence",
+  "Customer handling & sales",
+  "Teaching / explaining",
+  "Counselling & empathy",
+  "Leadership & teamwork",
+  "Business & money management",
+  "Physical fitness & discipline",
+  "Basic first aid & health knowledge",
+  "Legal & civic awareness",
+  "Creativity & design sense",
+  "Writing & storytelling",
+  "Time management & self-study"
+ ],
+ "exams": [
+  {
+   "id": "jee_main",
+   "name": "JEE Main",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "body": "NTA",
+   "what": "National exam for B.E./B.Tech and B.Arch at NITs, IIITs and many colleges. Also the gateway to JEE Advanced (IITs).",
+   "eligibility": "12th (or appearing) with Physics, Chemistry and Maths. Check the current bulletin for marks and attempt limits.",
+   "url": "https://jeemain.nta.nic.in"
+  },
+  {
+   "id": "jee_adv",
+   "name": "JEE Advanced",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "body": "IITs (organising IIT changes every year)",
+   "what": "Entrance for the IITs, taken by top JEE Main qualifiers.",
+   "eligibility": "Qualify in the JEE Main merit list; attempt limits apply.",
+   "url": "https://jeeadv.ac.in"
+  },
+  {
+   "id": "neet_ug",
+   "name": "NEET UG",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "body": "NTA",
+   "what": "Single national entrance for MBBS, BDS, AYUSH (BAMS/BHMS/BUMS), BVSc and many nursing and allied-health courses.",
+   "eligibility": "12th with Physics, Chemistry and Biology/Biotechnology. Minimum age applies. Check the current bulletin.",
+   "url": "https://neet.nta.nic.in"
+  },
+  {
+   "id": "cuet_ug",
+   "name": "CUET (UG)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "NTA",
+   "what": "Common entrance for BA, B.Sc, B.Com and other degrees at central universities and many state and private universities.",
+   "eligibility": "12th pass or appearing. Subjects depend on the course and university.",
+   "url": "https://cuet.nta.nic.in"
+  },
+  {
+   "id": "state_cet",
+   "name": "State CETs (for example MHT-CET in Maharashtra)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "pcm",
+    "pcb"
+   ],
+   "body": "State CET cells",
+   "what": "State-level entrance for engineering, pharmacy, agriculture and other degrees in your own state's colleges.",
+   "eligibility": "Usually 12th with the required subjects. Domicile rules and seat reservation differ by state.",
+   "url": ""
+  },
+  {
+   "id": "bitsat",
+   "name": "BITSAT",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "body": "BITS Pilani",
+   "what": "Entrance for engineering and other degrees at BITS campuses (private university).",
+   "eligibility": "12th with Physics, Chemistry and Maths with minimum marks. Check the website.",
+   "url": "https://www.bitsadmission.com"
+  },
+  {
+   "id": "clat",
+   "name": "CLAT (UG)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "Consortium of National Law Universities",
+   "what": "Entrance for 5-year integrated law degrees (BA LLB) at National Law Universities.",
+   "eligibility": "12th pass in any stream. Minimum marks vary.",
+   "url": "https://consortiumofnlus.ac.in"
+  },
+  {
+   "id": "design_ent",
+   "name": "Design entrances (NIFT, NID DAT, UCEED)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "NIFT / NID / IIT Bombay",
+   "what": "Entrance for fashion, product, graphic and communication design degrees.",
+   "eligibility": "12th pass in any stream. Check each exam.",
+   "url": "https://www.nift.ac.in"
+  },
+  {
+   "id": "nchm_jee",
+   "name": "NCHM JEE",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "NTA",
+   "what": "Entrance for the B.Sc in Hospitality and Hotel Administration at NCHM institutes.",
+   "eligibility": "12th pass with English. Check the bulletin.",
+   "url": "https://nchmjee.nta.nic.in"
+  },
+  {
+   "id": "ca_found",
+   "name": "CA Foundation (ICAI)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "commerce",
+    "any"
+   ],
+   "body": "ICAI",
+   "what": "First level of the Chartered Accountant course. You can register early and appear after 12th.",
+   "eligibility": "Check ICAI rules for registration and exam windows.",
+   "url": "https://www.icai.org"
+  },
+  {
+   "id": "cs_cseet",
+   "name": "CS entry test (CSEET)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "commerce",
+    "any"
+   ],
+   "body": "ICSI",
+   "what": "Entry test for the Company Secretary course.",
+   "eligibility": "12th pass or appearing, any stream.",
+   "url": "https://www.icsi.edu"
+  },
+  {
+   "id": "cma_found",
+   "name": "CMA Foundation",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "commerce",
+    "any"
+   ],
+   "body": "ICMAI",
+   "what": "First level of the Cost and Management Accountant course.",
+   "eligibility": "12th pass or appearing.",
+   "url": "https://icmai.in"
+  },
+  {
+   "id": "ipmat",
+   "name": "IPMAT and BBA/BMS entrances",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "IIMs and business schools",
+   "what": "Entrance for 5-year integrated management programmes and BBA at top business schools.",
+   "eligibility": "12th pass. Age and marks differ by institute.",
+   "url": "https://www.iimidr.ac.in"
+  },
+  {
+   "id": "poly_adm",
+   "name": "Polytechnic (diploma) admission",
+   "kind": "entrance",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "State technical education boards",
+   "what": "Admission to 3-year diploma engineering after 10th. Leads to junior engineer jobs or direct entry to the 2nd year of B.Tech.",
+   "eligibility": "10th pass. Rules and entrance tests differ by state.",
+   "url": ""
+  },
+  {
+   "id": "iti_adm",
+   "name": "ITI admission (NCVT / SCVT)",
+   "kind": "entrance",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "State ITI admission portals, DGT",
+   "what": "Join trade courses of 6 months to 2 years, such as Electrician, Fitter, Welder and COPA (computer operator).",
+   "eligibility": "8th or 10th pass depending on the trade. Check your state portal.",
+   "url": "https://dgt.gov.in"
+  },
+  {
+   "id": "deled",
+   "name": "D.El.Ed (teacher education, state)",
+   "kind": "entrance",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "State education boards / SCERT",
+   "what": "2-year diploma for primary-school teaching. Followed by TET/CTET.",
+   "eligibility": "12th pass. Marks and process vary by state.",
+   "url": ""
+  },
+  {
+   "id": "bed",
+   "name": "B.Ed entrance (state / NCET)",
+   "kind": "entrance",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "State bodies / NTA",
+   "what": "Teacher-training degree after graduation. Needed for secondary school teaching.",
+   "eligibility": "Bachelor's degree with minimum marks. Check your state.",
+   "url": ""
+  },
+  {
+   "id": "gate",
+   "name": "GATE",
+   "kind": "entrance",
+   "level": "graduate",
+   "fields": [
+    "pcm"
+   ],
+   "body": "IITs / IISc (organiser changes every year)",
+   "what": "Entrance for M.Tech and used by many PSUs to hire engineers.",
+   "eligibility": "Bachelor's degree (or final year) in engineering, technology or science.",
+   "url": ""
+  },
+  {
+   "id": "cat",
+   "name": "CAT and other MBA entrances",
+   "kind": "entrance",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "IIMs (CAT), others (MAT, XAT)",
+   "what": "Entrance for MBA/PGDM at IIMs and other business schools.",
+   "eligibility": "Bachelor's degree with minimum marks (final year allowed).",
+   "url": "https://iimcat.ac.in"
+  },
+  {
+   "id": "ugc_net",
+   "name": "UGC NET",
+   "kind": "entrance",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "NTA",
+   "what": "Qualifies you to become an Assistant Professor and for research fellowships (JRF).",
+   "eligibility": "Master's degree (or final year) in the subject.",
+   "url": "https://ugcnet.nta.ac.in"
+  },
+  {
+   "id": "ctet",
+   "name": "CTET / State TET",
+   "kind": "entrance",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "CBSE / state boards",
+   "what": "Eligibility test to teach in central and state government schools.",
+   "eligibility": "D.El.Ed or B.Ed (or appearing). Check primary or upper-primary level.",
+   "url": "https://ctet.nic.in"
+  },
+  {
+   "id": "rrb_group_d",
+   "name": "RRB Group D (Indian Railways)",
+   "kind": "govt",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Railway Recruitment Boards",
+   "what": "Track maintainer, helper and assistant posts in Indian Railways.",
+   "eligibility": "10th pass or ITI/NCVT (see notification). Age and medical standards apply.",
+   "url": "https://indianrailways.gov.in"
+  },
+  {
+   "id": "rrb_alp",
+   "name": "RRB ALP & Technician",
+   "kind": "govt",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Railway Recruitment Boards",
+   "what": "Assistant Loco Pilot and technician posts in Indian Railways.",
+   "eligibility": "10th plus ITI in listed trades, or a diploma/degree in engineering (as notified).",
+   "url": "https://indianrailways.gov.in"
+  },
+  {
+   "id": "rrb_ntpc",
+   "name": "RRB NTPC (12th and graduate level posts)",
+   "kind": "govt",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "Railway Recruitment Boards",
+   "what": "Clerk, typist, accounts clerk, station master and similar posts. Separate posts for 12th pass and graduates.",
+   "eligibility": "12th pass for undergraduate-level posts, graduation for graduate-level posts. See notification.",
+   "url": "https://indianrailways.gov.in"
+  },
+  {
+   "id": "rrb_je",
+   "name": "RRB JE (Junior Engineer)",
+   "kind": "govt",
+   "level": "diploma",
+   "fields": [
+    "pcm"
+   ],
+   "body": "Railway Recruitment Boards",
+   "what": "Junior Engineer posts in Indian Railways.",
+   "eligibility": "Diploma or degree in the relevant engineering branch.",
+   "url": "https://indianrailways.gov.in"
+  },
+  {
+   "id": "ssc_mts",
+   "name": "SSC MTS and Havaldar",
+   "kind": "govt",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Staff Selection Commission",
+   "what": "Support-staff posts in central government offices.",
+   "eligibility": "10th pass. Age limits apply.",
+   "url": "https://ssc.gov.in"
+  },
+  {
+   "id": "ssc_gd",
+   "name": "SSC GD Constable",
+   "kind": "defence",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Staff Selection Commission",
+   "what": "Constable posts in BSF, CRPF, CISF, ITBP, SSB, Assam Rifles and NCB.",
+   "eligibility": "10th pass. Physical standards and fitness tests apply.",
+   "url": "https://ssc.gov.in"
+  },
+  {
+   "id": "ssc_chsl",
+   "name": "SSC CHSL",
+   "kind": "govt",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "Staff Selection Commission",
+   "what": "Lower Division Clerk, Postal/Sorting Assistant and Data Entry Operator posts.",
+   "eligibility": "12th pass.",
+   "url": "https://ssc.gov.in"
+  },
+  {
+   "id": "ssc_cgl",
+   "name": "SSC CGL",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "Staff Selection Commission",
+   "what": "Officer-level posts such as Inspector, Auditor and Tax Assistant in central departments.",
+   "eligibility": "Bachelor's degree in any stream. Some posts need extra qualifications.",
+   "url": "https://ssc.gov.in"
+  },
+  {
+   "id": "ssc_je",
+   "name": "SSC JE",
+   "kind": "govt",
+   "level": "diploma",
+   "fields": [
+    "pcm"
+   ],
+   "body": "Staff Selection Commission",
+   "what": "Junior Engineer posts (civil, electrical, mechanical) in central departments.",
+   "eligibility": "Diploma or degree in the relevant branch.",
+   "url": "https://ssc.gov.in"
+  },
+  {
+   "id": "ibps_clerk",
+   "name": "IBPS Clerk",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "IBPS",
+   "what": "Clerical posts in public sector banks.",
+   "eligibility": "Bachelor's degree in any stream. Computer knowledge expected.",
+   "url": "https://www.ibps.in"
+  },
+  {
+   "id": "ibps_po",
+   "name": "IBPS PO",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "IBPS",
+   "what": "Probationary Officer posts in public sector banks.",
+   "eligibility": "Bachelor's degree in any stream.",
+   "url": "https://www.ibps.in"
+  },
+  {
+   "id": "ibps_rrb",
+   "name": "IBPS RRB (Gramin banks)",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "IBPS",
+   "what": "Office Assistant and Officer posts in Regional Rural Banks that serve villages.",
+   "eligibility": "Bachelor's degree for most posts. Knowing the local language helps.",
+   "url": "https://www.ibps.in"
+  },
+  {
+   "id": "sbi_exams",
+   "name": "SBI Clerk / PO",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "State Bank of India",
+   "what": "Clerk (Junior Associate) and Probationary Officer posts at SBI.",
+   "eligibility": "Bachelor's degree in any stream.",
+   "url": "https://sbi.co.in/web/careers"
+  },
+  {
+   "id": "ibps_so",
+   "name": "IBPS SO (including Agriculture Field Officer)",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "pcb",
+    "any"
+   ],
+   "body": "IBPS",
+   "what": "Specialist Officer posts such as Agriculture Field Officer, IT Officer and Law Officer.",
+   "eligibility": "Degree in the relevant subject (for example agriculture for AFO).",
+   "url": "https://www.ibps.in"
+  },
+  {
+   "id": "upsc_cse",
+   "name": "UPSC Civil Services (IAS/IPS/IFS)",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "UPSC",
+   "what": "India's top civil services exam for administrative, police and foreign service officers.",
+   "eligibility": "Bachelor's degree in any stream. Age and attempt limits apply.",
+   "url": "https://upsc.gov.in"
+  },
+  {
+   "id": "state_psc",
+   "name": "State PSC exams",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "State Public Service Commissions",
+   "what": "State civil services and other state government officer posts.",
+   "eligibility": "Bachelor's degree. Domicile rules vary.",
+   "url": ""
+  },
+  {
+   "id": "nabard",
+   "name": "NABARD Grade A/B",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any",
+    "pcb"
+   ],
+   "body": "NABARD",
+   "what": "Officer posts in the bank for agriculture and rural development.",
+   "eligibility": "Bachelor's degree with minimum marks. Check the notification.",
+   "url": "https://www.nabard.org"
+  },
+  {
+   "id": "kvs_nvs",
+   "name": "KVS / NVS teacher recruitment",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "KVS / NVS",
+   "what": "Teacher posts in Kendriya and Navodaya Vidyalayas.",
+   "eligibility": "Degree plus B.Ed and CTET for most teaching posts.",
+   "url": "https://kvsangathan.nic.in"
+  },
+  {
+   "id": "india_post_gds",
+   "name": "India Post Gramin Dak Sevak",
+   "kind": "govt",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "India Post",
+   "what": "Branch postmaster and dak sevak posts in village post offices, selected mainly on 10th marks.",
+   "eligibility": "10th pass with local language and cycling/smartphone skills. See notification.",
+   "url": "https://indiapostgdsonline.gov.in"
+  },
+  {
+   "id": "anganwadi_asha",
+   "name": "Anganwadi / ASHA / Panchayat-level posts",
+   "kind": "govt",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "District and state departments",
+   "what": "Local posts such as Anganwadi worker and helper or ASHA, announced district by district.",
+   "eligibility": "Local residence and education rules differ by district. Follow your district notices.",
+   "url": ""
+  },
+  {
+   "id": "police_const",
+   "name": "State Police constable / SI",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "State police recruitment boards",
+   "what": "Constable and Sub-Inspector posts in your state police.",
+   "eligibility": "Usually 12th pass for constable, graduation for SI. Physical tests apply.",
+   "url": ""
+  },
+  {
+   "id": "aai",
+   "name": "AAI recruitment (Air Traffic Control and other posts)",
+   "kind": "govt",
+   "level": "graduate",
+   "fields": [
+    "pcm"
+   ],
+   "body": "Airports Authority of India",
+   "what": "Junior Executive (Air Traffic Control) needs a B.Sc with Physics and Maths or an engineering degree. AAI also hires Junior Assistants and others.",
+   "eligibility": "As per the current AAI notification.",
+   "url": "https://www.aai.aero"
+  },
+  {
+   "id": "army_agniveer",
+   "name": "Indian Army Agniveer",
+   "kind": "defence",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Indian Army",
+   "what": "Four-year Agniveer entry as soldier in General Duty, Technical, Clerk/Store Keeper and Tradesman roles.",
+   "eligibility": "8th, 10th or 12th depending on the role. Age and physical standards apply.",
+   "url": "https://joinindianarmy.nic.in"
+  },
+  {
+   "id": "army_tes",
+   "name": "Army Technical Entry Scheme (10+2 TES)",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "body": "Indian Army",
+   "what": "Join as an officer cadet after 12th with PCM. Selection by JEE Main score and SSB interview.",
+   "eligibility": "12th with Physics, Chemistry and Maths with minimum marks.",
+   "url": "https://joinindianarmy.nic.in"
+  },
+  {
+   "id": "nda",
+   "name": "NDA & NA (UPSC)",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "UPSC",
+   "what": "Entry to the National Defence Academy. Army wing: any stream. Navy and Air Force wings: 12th with Physics and Maths. Held twice a year.",
+   "eligibility": "Unmarried candidates in the notified age band. Check the current notice.",
+   "url": "https://upsc.gov.in"
+  },
+  {
+   "id": "navy_mr",
+   "name": "Navy Agniveer MR (Matric Recruit)",
+   "kind": "defence",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Indian Navy",
+   "what": "Navy roles such as chef, steward and hygienist for 10th pass candidates.",
+   "eligibility": "10th pass. Age, medical and physical standards apply.",
+   "url": "https://www.joinindiannavy.gov.in"
+  },
+  {
+   "id": "navy_ssr",
+   "name": "Navy Agniveer SSR (Senior Secondary Recruit)",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "pcm",
+    "pcb"
+   ],
+   "body": "Indian Navy",
+   "what": "Sailor roles for 12th pass candidates.",
+   "eligibility": "12th with Maths and Physics plus Chemistry, Biology or Computer Science. Check the notification.",
+   "url": "https://www.joinindiannavy.gov.in"
+  },
+  {
+   "id": "navy_btech",
+   "name": "Navy 10+2 (B.Tech) Cadet Entry",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "body": "Indian Navy",
+   "what": "Join as an officer cadet and study B.Tech at the Naval Academy. Selected by JEE Main rank and SSB interview.",
+   "eligibility": "12th with Physics, Chemistry and Maths with minimum marks.",
+   "url": "https://www.joinindiannavy.gov.in"
+  },
+  {
+   "id": "iaf_agniveer",
+   "name": "IAF Agniveervayu",
+   "kind": "defence",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "Indian Air Force",
+   "what": "Airman roles with separate science and non-science vacancies.",
+   "eligibility": "12th (Maths, Physics and English for science posts) or an equivalent diploma. Check the notification.",
+   "url": "https://agnipathvayu.cdac.in"
+  },
+  {
+   "id": "coast_guard",
+   "name": "Indian Coast Guard Navik (GD / DB)",
+   "kind": "defence",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Indian Coast Guard",
+   "what": "Navik General Duty (12th with Maths and Physics) and Domestic Branch (10th pass).",
+   "eligibility": "Depends on the branch. Age and medical standards apply.",
+   "url": "https://joinindiancoastguard.cdac.in"
+  },
+  {
+   "id": "cds",
+   "name": "CDS (UPSC)",
+   "kind": "defence",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "UPSC",
+   "what": "Officer entry to IMA, Indian Naval Academy, Air Force Academy and OTA after graduation.",
+   "eligibility": "Bachelor's degree (Navy/Air Force need specific subjects). Age limits apply.",
+   "url": "https://upsc.gov.in"
+  },
+  {
+   "id": "afcat",
+   "name": "AFCAT",
+   "kind": "defence",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "body": "Indian Air Force",
+   "what": "Officer entry to the Air Force in flying, technical and ground-duty branches.",
+   "eligibility": "Bachelor's degree. Flying branch needs Physics and Maths in 12th.",
+   "url": "https://afcat.cdac.in"
+  },
+  {
+   "id": "skill_india",
+   "name": "Skill India Digital Hub and short courses (PMKVY)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Skill Development",
+   "what": "Free or subsidised short skill courses with certificates, plus a job-linked training portal.",
+   "eligibility": "Open to most youth. Course eligibility differs. Check the current status of each scheme.",
+   "url": "https://www.skillindiadigital.gov.in"
+  },
+  {
+   "id": "ddugky",
+   "name": "DDU-GKY (rural placement-linked training)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Rural Development",
+   "what": "Free training and placement for rural poor youth in partner training centres.",
+   "eligibility": "Rural youth in the notified age band. Check the current status and your district centres.",
+   "url": "https://ddugky.info"
+  },
+  {
+   "id": "rseti",
+   "name": "RSETI (Rural Self-Employment Training)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Banks with Ministry of Rural Development",
+   "what": "Free residential short courses to start your own work: dairy, tailoring, mobile repair, beauty, agri-enterprise and more.",
+   "eligibility": "Rural youth, with simple education requirements. Check your district RSETI.",
+   "url": "https://www.nirdpr.org.in"
+  },
+  {
+   "id": "pm_vishwakarma",
+   "name": "PM Vishwakarma (traditional artisans)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Government of India",
+   "what": "Support for traditional artisans and craftspeople: training, toolkit support and credit.",
+   "eligibility": "Artisans in the listed trades. Check current status.",
+   "url": "https://pmvishwakarma.gov.in"
+  },
+  {
+   "id": "mudra",
+   "name": "Mudra loans (small business)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Banks / MUDRA",
+   "what": "Collateral-free loans for small businesses and self-employment.",
+   "eligibility": "Apply at a bank. Terms change, so ask the bank.",
+   "url": "https://www.mudra.org.in"
+  },
+  {
+   "id": "startup_india",
+   "name": "Startup India",
+   "kind": "scheme",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "DPIIT",
+   "what": "Registration, learning and funding support for new businesses.",
+   "eligibility": "Open to new entrepreneurs.",
+   "url": "https://www.startupindia.gov.in"
+  },
+  {
+   "id": "nrlm",
+   "name": "NRLM / Self-Help Groups (Aajeevika)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Rural Development",
+   "what": "Self-help groups, bank linkage and livelihood support, especially for rural women.",
+   "eligibility": "Join through your local SHG or block office.",
+   "url": "https://aajeevika.gov.in"
+  },
+  {
+   "id": "apprenticeship",
+   "name": "Apprenticeship India",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Skill Development",
+   "what": "Paid on-the-job training with employers.",
+   "eligibility": "Eligibility depends on the trade. Check the portal.",
+   "url": "https://www.apprenticeshipindia.gov.in"
+  },
+  {
+   "id": "pm_internship",
+   "name": "PM Internship Scheme",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Corporate Affairs",
+   "what": "Internships with top companies. Eligibility and stipend rules change, so check the portal.",
+   "eligibility": "Age and education conditions apply. Check the portal.",
+   "url": "https://pminternship.mca.gov.in"
+  },
+  {
+   "id": "ncs",
+   "name": "National Career Service (NCS) portal",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "Ministry of Labour and Employment",
+   "what": "Free government job portal with openings, career counselling and local career centres.",
+   "eligibility": "Open to all job seekers.",
+   "url": "https://www.ncs.gov.in"
+  },
+  {
+   "id": "csc",
+   "name": "Common Service Centre (CSC) / Digital Seva",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "CSC e-Governance Services",
+   "what": "Become a village-level entrepreneur offering government and digital services.",
+   "eligibility": "Basic education and computer skills. Apply on the CSC portal.",
+   "url": "https://csc.gov.in"
+  },
+  {
+   "id": "kvk",
+   "name": "Krishi Vigyan Kendra (KVK) training",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "ICAR",
+   "what": "Free or low-cost farmer training in every district: crops, dairy, poultry, mushroom, processing.",
+   "eligibility": "Open to farmers and rural youth. Check your district KVK.",
+   "url": "https://kvk.icar.gov.in"
+  },
+  {
+   "id": "manage",
+   "name": "MANAGE agri-business training",
+   "kind": "scheme",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "body": "MANAGE, Hyderabad",
+   "what": "Training and incubation for agri-entrepreneurs.",
+   "eligibility": "Open to farmers, graduates and entrepreneurs.",
+   "url": "https://www.manage.gov.in"
+  },
+  {
+   "id": "drone_rpto",
+   "name": "Drone pilot training (DGCA-approved RPTO)",
+   "kind": "scheme",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "body": "DGCA-approved training organisations",
+   "what": "Training for a remote pilot certificate, used in agriculture, surveying and photography.",
+   "eligibility": "Check the current age and education rules on the DGCA site.",
+   "url": "https://digitalsky.dgca.gov.in"
+  }
+ ],
+ "careers": [
+  {
+   "id": "railway_group_d",
+   "title": "Railway Group D / track maintainer",
+   "group": "Government job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt",
+    "trade"
+   ],
+   "routes": [
+    "rrb_group_d"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    }
+   ],
+   "blurb": "Stable railway job with physical work. Selected through a computer test, a physical test and medical."
+  },
+  {
+   "id": "railway_alp",
+   "title": "Railway Assistant Loco Pilot / Technician",
+   "group": "Government job",
+   "level": "10th",
+   "fields": [
+    "any",
+    "vocational"
+   ],
+   "interests": [
+    "govt",
+    "trade",
+    "tech"
+   ],
+   "routes": [
+    "rrb_alp",
+    "iti_adm"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Mechanical / fitting / welding",
+     "required": 3
+    },
+    {
+     "skill": "Electrical wiring & safety",
+     "required": 3
+    }
+   ],
+   "blurb": "Run and maintain trains. Usually needs 10th plus ITI in a technical trade."
+  },
+  {
+   "id": "ssc_mts_role",
+   "title": "Government office staff (SSC MTS)",
+   "group": "Government job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt"
+   ],
+   "routes": [
+    "ssc_mts"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Support-staff jobs in central government offices after the 10th."
+  },
+  {
+   "id": "police_ssc_gd",
+   "title": "Paramilitary constable (BSF, CRPF, CISF...)",
+   "group": "Defence & uniformed services",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "sports",
+    "govt"
+   ],
+   "routes": [
+    "ssc_gd"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Hindi / regional language writing",
+     "required": 3
+    }
+   ],
+   "blurb": "Join central armed police forces as a constable. Fitness and medical tests are important."
+  },
+  {
+   "id": "army_soldier",
+   "title": "Indian Army soldier (Agniveer)",
+   "group": "Defence & uniformed services",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "sports"
+   ],
+   "routes": [
+    "army_agniveer"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve as a soldier through the Agniveer scheme. Several roles open for 10th and 12th pass."
+  },
+  {
+   "id": "navy_sailor_mr",
+   "title": "Indian Navy sailor (Agniveer MR)",
+   "group": "Defence & uniformed services",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "hosp"
+   ],
+   "routes": [
+    "navy_mr"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Cooking & food handling",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Navy roles like chef, steward and hygienist for 10th pass candidates."
+  },
+  {
+   "id": "coast_guard_navik",
+   "title": "Coast Guard Navik",
+   "group": "Defence & uniformed services",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "sports"
+   ],
+   "routes": [
+    "coast_guard"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve on ships and coastal duty. Domestic Branch needs 10th, General Duty needs 12th with Maths and Physics."
+  },
+  {
+   "id": "gramin_dak_sevak",
+   "title": "Village post office worker (Gramin Dak Sevak)",
+   "group": "Government job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt",
+    "social"
+   ],
+   "routes": [
+    "india_post_gds"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Hindi / regional language writing",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Run the village post office. Selection is mainly on 10th marks, so no big exam."
+  },
+  {
+   "id": "anganwadi_asha_worker",
+   "title": "Anganwadi / ASHA community health worker",
+   "group": "Government job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "social",
+    "health",
+    "teach"
+   ],
+   "routes": [
+    "anganwadi_asha"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Hindi / regional language writing",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve mothers and children in your own village. Hiring is local, announced by district."
+  },
+  {
+   "id": "electrician",
+   "title": "Electrician (ITI) / wireman",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any",
+    "vocational"
+   ],
+   "interests": [
+    "trade",
+    "tech",
+    "biz"
+   ],
+   "routes": [
+    "iti_adm",
+    "skill_india",
+    "rseti"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Electrical wiring & safety",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Solar / renewable basics",
+     "required": 3
+    }
+   ],
+   "blurb": "In demand in every village and town. Can work for a company or run your own repair and wiring work."
+  },
+  {
+   "id": "fitter_welder",
+   "title": "Fitter / welder / machinist (ITI)",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any",
+    "vocational"
+   ],
+   "interests": [
+    "trade"
+   ],
+   "routes": [
+    "iti_adm",
+    "skill_india"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Mechanical / fitting / welding",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Factory and workshop jobs, also self-employment with a small workshop."
+  },
+  {
+   "id": "mobile_repair",
+   "title": "Mobile and electronics repair technician",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "tech",
+    "trade",
+    "biz"
+   ],
+   "routes": [
+    "skill_india",
+    "rseti"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Mobile & electronics repair",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    }
+   ],
+   "blurb": "Low-cost start, high local demand. Run your own repair shop or work with a service centre."
+  },
+  {
+   "id": "solar_technician",
+   "title": "Solar panel installer / technician",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any",
+    "pcm"
+   ],
+   "interests": [
+    "trade",
+    "tech",
+    "science"
+   ],
+   "routes": [
+    "skill_india",
+    "iti_adm"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Solar / renewable basics",
+     "required": 3
+    },
+    {
+     "skill": "Electrical wiring & safety",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    }
+   ],
+   "blurb": "Fast-growing green job. Install and service rooftop and village solar systems."
+  },
+  {
+   "id": "computer_operator",
+   "title": "Computer operator / data entry (COPA)",
+   "group": "Private sector job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "tech",
+    "govt"
+   ],
+   "routes": [
+    "iti_adm",
+    "skill_india"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "MS Office / typing",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Entry-level office job and the base for many government clerical posts."
+  },
+  {
+   "id": "csc_operator",
+   "title": "Village digital service centre (CSC) operator",
+   "group": "Business & self-employment",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "tech",
+    "biz",
+    "social"
+   ],
+   "routes": [
+    "csc",
+    "skill_india"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    }
+   ],
+   "blurb": "Offer government forms, banking and digital services in your village and earn from every service."
+  },
+  {
+   "id": "tailor_fashion",
+   "title": "Tailoring, garments and fashion work",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "design",
+    "biz"
+   ],
+   "routes": [
+    "rseti",
+    "skill_india",
+    "nrlm"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Tailoring & stitching",
+     "required": 3
+    },
+    {
+     "skill": "Creativity & design sense",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    }
+   ],
+   "blurb": "Start with stitching and boutique work, then grow into garment units or online selling."
+  },
+  {
+   "id": "beauty_wellness",
+   "title": "Beauty and wellness professional",
+   "group": "Skilled trade",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "design",
+    "biz",
+    "health"
+   ],
+   "routes": [
+    "rseti",
+    "skill_india"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Beauty & grooming",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    }
+   ],
+   "blurb": "Parlour or home-based services. Strong demand and women-friendly work."
+  },
+  {
+   "id": "hospitality_staff",
+   "title": "Hotel, restaurant and food service",
+   "group": "Private sector job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "hosp"
+   ],
+   "routes": [
+    "skill_india"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Cooking & food handling",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Spoken English",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    }
+   ],
+   "blurb": "Kitchen, front desk and service jobs in hotels and restaurants. Short courses can open doors."
+  },
+  {
+   "id": "retail_sales",
+   "title": "Retail and customer service executive",
+   "group": "Private sector job",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "biz",
+    "hosp"
+   ],
+   "routes": [
+    "skill_india",
+    "ncs"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Spoken English",
+     "required": 3
+    }
+   ],
+   "blurb": "Shops, malls and call centres hire freshers. Good spoken skills matter most."
+  },
+  {
+   "id": "modern_farmer",
+   "title": "Modern farming and agri-entrepreneur",
+   "group": "Agriculture & rural livelihood",
+   "level": "10th",
+   "fields": [
+    "any",
+    "pcb"
+   ],
+   "interests": [
+    "agri",
+    "biz",
+    "science"
+   ],
+   "routes": [
+    "kvk",
+    "manage",
+    "mudra",
+    "nrlm"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Farming practices",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    }
+   ],
+   "blurb": "Move beyond traditional farming: better crops, organic produce, direct selling and farmer groups (FPOs)."
+  },
+  {
+   "id": "dairy_poultry",
+   "title": "Dairy, poultry and fisheries enterprise",
+   "group": "Agriculture & rural livelihood",
+   "level": "10th",
+   "fields": [
+    "any",
+    "pcb"
+   ],
+   "interests": [
+    "agri",
+    "biz"
+   ],
+   "routes": [
+    "kvk",
+    "rseti",
+    "mudra"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Animal care",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    }
+   ],
+   "blurb": "Run a small unit with bank support. Training is available free through KVKs and RSETIs."
+  },
+  {
+   "id": "food_processing",
+   "title": "Village food processing (pickles, millets, bakery)",
+   "group": "Agriculture & rural livelihood",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "biz",
+    "hosp",
+    "agri"
+   ],
+   "routes": [
+    "nrlm",
+    "rseti",
+    "mudra"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Cooking & food handling",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Digital marketing",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    }
+   ],
+   "blurb": "Turn local produce into packaged products. Self-help groups can start together."
+  },
+  {
+   "id": "drone_operator",
+   "title": "Agriculture drone operator",
+   "group": "Agriculture & rural livelihood",
+   "level": "10th",
+   "fields": [
+    "any",
+    "pcm"
+   ],
+   "interests": [
+    "tech",
+    "agri",
+    "science"
+   ],
+   "routes": [
+    "drone_rpto",
+    "skill_india"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    },
+    {
+     "skill": "Farming practices",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    }
+   ],
+   "blurb": "New skilled job: spray, survey and photograph fields using drones. Needs approved training."
+  },
+  {
+   "id": "bank_mitra_agent",
+   "title": "Bank Mitra / insurance and finance agent",
+   "group": "Business & self-employment",
+   "level": "10th",
+   "fields": [
+    "any",
+    "commerce"
+   ],
+   "interests": [
+    "bank",
+    "biz",
+    "social"
+   ],
+   "routes": [
+    "skill_india",
+    "csc"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve villagers as a banking correspondent or licensed insurance agent, earning commission."
+  },
+  {
+   "id": "startup_business",
+   "title": "Start your own business",
+   "group": "Business & self-employment",
+   "level": "10th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "biz"
+   ],
+   "routes": [
+    "rseti",
+    "mudra",
+    "startup_india",
+    "nrlm"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Business & money management",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "From a village shop to a startup. Free training (RSETI), loans (Mudra) and support (Startup India) exist."
+  },
+  {
+   "id": "diploma_engineer",
+   "title": "Diploma engineer / Junior Engineer",
+   "group": "Study & profession",
+   "level": "10th",
+   "fields": [
+    "any",
+    "pcm",
+    "vocational"
+   ],
+   "interests": [
+    "tech",
+    "trade",
+    "science"
+   ],
+   "routes": [
+    "poly_adm",
+    "rrb_je",
+    "ssc_je"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Mechanical / fitting / welding",
+     "required": 3
+    },
+    {
+     "skill": "Electrical wiring & safety",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    }
+   ],
+   "blurb": "3-year diploma after 10th. Leads to junior engineer jobs or lateral entry into B.Tech."
+  },
+  {
+   "id": "ssc_chsl_clerk",
+   "title": "Government clerk (SSC CHSL)",
+   "group": "Government job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt"
+   ],
+   "routes": [
+    "ssc_chsl"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "MS Office / typing",
+     "required": 3
+    }
+   ],
+   "blurb": "Clerk, postal assistant and data entry posts in central departments after 12th."
+  },
+  {
+   "id": "railway_ntpc_ug",
+   "title": "Railway clerk / accounts clerk (NTPC 12th level)",
+   "group": "Government job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt"
+   ],
+   "routes": [
+    "rrb_ntpc"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "MS Office / typing",
+     "required": 3
+    }
+   ],
+   "blurb": "Clerical and ticketing posts in Indian Railways."
+  },
+  {
+   "id": "nda_officer",
+   "title": "Armed forces officer through NDA",
+   "group": "Defence & uniformed services",
+   "level": "12th",
+   "fields": [
+    "any",
+    "pcm"
+   ],
+   "interests": [
+    "defence",
+    "sports",
+    "science"
+   ],
+   "routes": [
+    "nda"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    }
+   ],
+   "blurb": "Train at the National Defence Academy and become an Army, Navy or Air Force officer after graduation."
+  },
+  {
+   "id": "army_navy_tech_officer",
+   "title": "Technical officer cadet (Army TES / Navy B.Tech)",
+   "group": "Defence & uniformed services",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "interests": [
+    "defence",
+    "tech",
+    "science"
+   ],
+   "routes": [
+    "army_tes",
+    "navy_btech",
+    "jee_main"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Study engineering while training as an officer cadet. Needs 12th PCM."
+  },
+  {
+   "id": "navy_sailor_ssr",
+   "title": "Indian Navy sailor (Agniveer SSR)",
+   "group": "Defence & uniformed services",
+   "level": "12th",
+   "fields": [
+    "pcm",
+    "pcb"
+   ],
+   "interests": [
+    "defence",
+    "tech"
+   ],
+   "routes": [
+    "navy_ssr"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    }
+   ],
+   "blurb": "Technical sailor roles for 12th pass candidates with Maths and Physics."
+  },
+  {
+   "id": "airman_iaf",
+   "title": "Indian Air Force airman (Agniveervayu)",
+   "group": "Defence & uniformed services",
+   "level": "12th",
+   "fields": [
+    "any",
+    "pcm"
+   ],
+   "interests": [
+    "defence",
+    "tech"
+   ],
+   "routes": [
+    "iaf_agniveer"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve in technical and non-technical airman roles."
+  },
+  {
+   "id": "state_police",
+   "title": "State police constable / sub-inspector",
+   "group": "Defence & uniformed services",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "law",
+    "govt"
+   ],
+   "routes": [
+    "police_const"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Legal & civic awareness",
+     "required": 3
+    },
+    {
+     "skill": "Hindi / regional language writing",
+     "required": 3
+    }
+   ],
+   "blurb": "Serve in your state police. Process and rules are set by each state."
+  },
+  {
+   "id": "engineer_btech",
+   "title": "Engineer (B.Tech / B.E.)",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "pcm"
+   ],
+   "interests": [
+    "tech",
+    "science",
+    "trade"
+   ],
+   "routes": [
+    "jee_main",
+    "jee_adv",
+    "state_cet",
+    "bitsat"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Programming (Python/Java/C)",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "4-year degree leading to jobs in IT, manufacturing, civil, electrical and many other fields."
+  },
+  {
+   "id": "software_developer",
+   "title": "Software developer / IT professional",
+   "group": "Private sector job",
+   "level": "12th",
+   "fields": [
+    "pcm",
+    "any"
+   ],
+   "interests": [
+    "tech"
+   ],
+   "routes": [
+    "jee_main",
+    "cuet_ug",
+    "state_cet"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Programming (Python/Java/C)",
+     "required": 3
+    },
+    {
+     "skill": "Web development",
+     "required": 3
+    },
+    {
+     "skill": "Data analysis (Excel/SQL)",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Build apps and websites. Possible through B.Tech, BCA or strong self-learning with projects."
+  },
+  {
+   "id": "data_analyst",
+   "title": "Data analyst / AI helper roles",
+   "group": "Private sector job",
+   "level": "12th",
+   "fields": [
+    "pcm",
+    "commerce",
+    "any"
+   ],
+   "interests": [
+    "tech",
+    "science",
+    "bank"
+   ],
+   "routes": [
+    "cuet_ug",
+    "state_cet"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Data analysis (Excel/SQL)",
+     "required": 3
+    },
+    {
+     "skill": "Statistics basics",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Programming (Python/Java/C)",
+     "required": 3
+    }
+   ],
+   "blurb": "Work with data in Excel, SQL and Python. Growing demand in banks, retail and health."
+  },
+  {
+   "id": "doctor_mbbs",
+   "title": "Doctor (MBBS / BDS)",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "interests": [
+    "health",
+    "science",
+    "social"
+   ],
+   "routes": [
+    "neet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    }
+   ],
+   "blurb": "5.5-year degree after NEET UG. Government colleges are low cost, seats are limited."
+  },
+  {
+   "id": "ayush_doctor",
+   "title": "AYUSH doctor (BAMS / BHMS / BUMS)",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "interests": [
+    "health",
+    "science",
+    "social"
+   ],
+   "routes": [
+    "neet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Ayurveda, homoeopathy and Unani doctors. Admission through NEET UG counselling."
+  },
+  {
+   "id": "nurse_midwife",
+   "title": "Nurse / midwife (ANM, GNM, B.Sc Nursing)",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb",
+    "any"
+   ],
+   "interests": [
+    "health",
+    "social"
+   ],
+   "routes": [
+    "neet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    }
+   ],
+   "blurb": "High demand everywhere including rural hospitals. Entry rules differ for ANM, GNM and B.Sc, so check your state nursing council."
+  },
+  {
+   "id": "lab_paramedic",
+   "title": "Lab technician / paramedic (DMLT, OT, radiology)",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "interests": [
+    "health",
+    "science",
+    "tech"
+   ],
+   "routes": [
+    "skill_india"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    }
+   ],
+   "blurb": "Shorter courses with quick jobs in hospitals, labs and diagnostic centres."
+  },
+  {
+   "id": "pharmacist",
+   "title": "Pharmacist (D.Pharm / B.Pharm)",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb",
+    "pcm"
+   ],
+   "interests": [
+    "health",
+    "science",
+    "biz"
+   ],
+   "routes": [
+    "state_cet"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Accounting basics",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Work in medical stores, hospitals and pharma companies, or open your own pharmacy after registration."
+  },
+  {
+   "id": "physio_ot",
+   "title": "Physiotherapist / occupational therapist",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "interests": [
+    "health",
+    "sports",
+    "social"
+   ],
+   "routes": [
+    "state_cet",
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    }
+   ],
+   "blurb": "Help people recover from injury and illness. Strong demand in clinics and sports."
+  },
+  {
+   "id": "psychologist",
+   "title": "Psychologist / counsellor",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "mind",
+    "social",
+    "health",
+    "teach"
+   ],
+   "routes": [
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Statistics basics",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "BA/B.Sc Psychology, then MA/M.Sc. For clinical work, a recognised M.Phil/PG route and registration are needed, so plan 5+ years."
+  },
+  {
+   "id": "social_worker",
+   "title": "Social worker / NGO programme officer",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "social",
+    "mind",
+    "govt"
+   ],
+   "routes": [
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Legal & civic awareness",
+     "required": 3
+    }
+   ],
+   "blurb": "BSW/MSW or related degree. Work with NGOs, government schemes and community projects."
+  },
+  {
+   "id": "school_teacher",
+   "title": "School teacher",
+   "group": "Government job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "teach",
+    "social",
+    "govt"
+   ],
+   "routes": [
+    "deled",
+    "bed",
+    "ctet",
+    "kvs_nvs"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Teaching / explaining",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Primary teacher after D.El.Ed or B.Ed and TET/CTET. Government and private schools both hire."
+  },
+  {
+   "id": "ca_cs_cma",
+   "title": "Chartered Accountant / Company Secretary / Cost Accountant",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "commerce",
+    "any"
+   ],
+   "interests": [
+    "bank",
+    "biz",
+    "law"
+   ],
+   "routes": [
+    "ca_found",
+    "cs_cseet",
+    "cma_found"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Accounting basics",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    },
+    {
+     "skill": "Legal & civic awareness",
+     "required": 3
+    }
+   ],
+   "blurb": "Professional courses with exams in stages. High respect and demand but needs steady study."
+  },
+  {
+   "id": "accountant_gst",
+   "title": "Accountant / GST and tax assistant",
+   "group": "Private sector job",
+   "level": "12th",
+   "fields": [
+    "commerce",
+    "any"
+   ],
+   "interests": [
+    "bank",
+    "biz"
+   ],
+   "routes": [
+    "cuet_ug",
+    "skill_india"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Accounting basics",
+     "required": 3
+    },
+    {
+     "skill": "MS Office / typing",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    }
+   ],
+   "blurb": "B.Com plus Tally and GST skills. Work in firms, shops or start a tax-filing service."
+  },
+  {
+   "id": "lawyer",
+   "title": "Lawyer",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "law",
+    "govt",
+    "social"
+   ],
+   "routes": [
+    "clat",
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Legal & civic awareness",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    }
+   ],
+   "blurb": "BA LLB or LLB after graduation. District court practice, corporate law, judiciary exams."
+  },
+  {
+   "id": "designer",
+   "title": "Designer (fashion, graphics, product)",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "design",
+    "media",
+    "biz"
+   ],
+   "routes": [
+    "design_ent"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Creativity & design sense",
+     "required": 3
+    },
+    {
+     "skill": "Video / photo editing",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    }
+   ],
+   "blurb": "Design degrees through NIFT, NID, UCEED or private colleges, or start with short digital design courses."
+  },
+  {
+   "id": "journalist_creator",
+   "title": "Journalist / content creator",
+   "group": "Private sector job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "media",
+    "design",
+    "social"
+   ],
+   "routes": [
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Video / photo editing",
+     "required": 3
+    },
+    {
+     "skill": "Internet & smartphone skills",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    }
+   ],
+   "blurb": "Reporting, video and social media. Local-language content creators are in high demand."
+  },
+  {
+   "id": "hotel_management",
+   "title": "Hotel management and tourism",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "hosp",
+    "biz"
+   ],
+   "routes": [
+    "nchm_jee"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Cooking & food handling",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Spoken English",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Degree or diploma with jobs in hotels, airlines and travel companies."
+  },
+  {
+   "id": "sports_fitness",
+   "title": "Sports coach / fitness trainer",
+   "group": "Private sector job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "sports",
+    "health",
+    "teach"
+   ],
+   "routes": [
+    "cuet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Teaching / explaining",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Coaching, gym training and physical education. Courses are available at sports universities."
+  },
+  {
+   "id": "freelance_digital",
+   "title": "Freelancer in digital skills (content, video, marketing)",
+   "group": "Business & self-employment",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "tech",
+    "media",
+    "design",
+    "biz"
+   ],
+   "routes": [
+    "skill_india"
+   ],
+   "kind": "business",
+   "skills": [
+    {
+     "skill": "Digital marketing",
+     "required": 3
+    },
+    {
+     "skill": "Video / photo editing",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    },
+    {
+     "skill": "Customer handling & sales",
+     "required": 3
+    }
+   ],
+   "blurb": "Earn from home or village by serving clients online. Start with free courses and sample work."
+  },
+  {
+   "id": "agri_graduate",
+   "title": "Agriculture officer / agri scientist",
+   "group": "Study & profession",
+   "level": "12th",
+   "fields": [
+    "pcb",
+    "pcm"
+   ],
+   "interests": [
+    "agri",
+    "science",
+    "govt"
+   ],
+   "routes": [
+    "cuet_ug",
+    "state_cet",
+    "ibps_so"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Farming practices",
+     "required": 3
+    },
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Data analysis (Excel/SQL)",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    }
+   ],
+   "blurb": "B.Sc Agriculture then jobs in banks, state departments, research and agri-companies."
+  },
+  {
+   "id": "veterinary",
+   "title": "Veterinary doctor",
+   "group": "Healthcare",
+   "level": "12th",
+   "fields": [
+    "pcb"
+   ],
+   "interests": [
+    "agri",
+    "health",
+    "science"
+   ],
+   "routes": [
+    "neet_ug"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Animal care",
+     "required": 3
+    },
+    {
+     "skill": "Biology & chemistry (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Basic first aid & health knowledge",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    }
+   ],
+   "blurb": "BVSc after NEET UG. Strong need in rural areas for livestock health."
+  },
+  {
+   "id": "forest_guard",
+   "title": "Forest guard / ranger",
+   "group": "Government job",
+   "level": "12th",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "agri",
+    "govt",
+    "science"
+   ],
+   "routes": [
+    "state_psc"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "General science",
+     "required": 3
+    },
+    {
+     "skill": "Hindi / regional language writing",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Protect forests and wildlife. Recruitment is by state; physical tests are important."
+  },
+  {
+   "id": "ssc_cgl_officer",
+   "title": "Central government officer (SSC CGL)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt",
+    "bank"
+   ],
+   "routes": [
+    "ssc_cgl"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "MS Office / typing",
+     "required": 3
+    }
+   ],
+   "blurb": "Inspector, auditor and tax assistant posts in central departments."
+  },
+  {
+   "id": "bank_officer",
+   "title": "Bank clerk / officer (IBPS, SBI, Gramin banks)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "any",
+    "commerce"
+   ],
+   "interests": [
+    "bank",
+    "govt",
+    "social"
+   ],
+   "routes": [
+    "ibps_clerk",
+    "ibps_po",
+    "ibps_rrb",
+    "sbi_exams"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Computer basics",
+     "required": 3
+    }
+   ],
+   "blurb": "Public sector bank jobs. Gramin banks serve villages and value local language skills."
+  },
+  {
+   "id": "civil_services",
+   "title": "Civil services officer (IAS / IPS / state PSC)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "govt",
+    "law",
+    "social"
+   ],
+   "routes": [
+    "upsc_cse",
+    "state_psc"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Legal & civic awareness",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Top administrative and police posts. Needs long preparation but any degree is accepted."
+  },
+  {
+   "id": "defence_officer",
+   "title": "Armed forces officer (CDS / AFCAT)",
+   "group": "Defence & uniformed services",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "defence",
+    "sports"
+   ],
+   "routes": [
+    "cds",
+    "afcat"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "Physical fitness & discipline",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    }
+   ],
+   "blurb": "Join as an officer after graduation through CDS or AFCAT."
+  },
+  {
+   "id": "air_traffic_controller",
+   "title": "Air Traffic Controller (AAI)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "pcm"
+   ],
+   "interests": [
+    "tech",
+    "govt",
+    "science"
+   ],
+   "routes": [
+    "aai"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Spoken English",
+     "required": 3
+    },
+    {
+     "skill": "Reasoning & aptitude",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Guide aircraft at airports. Needs a B.Sc with Physics and Maths or an engineering degree, then AAI selection and training."
+  },
+  {
+   "id": "lecturer_researcher",
+   "title": "College lecturer / researcher",
+   "group": "Study & profession",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "teach",
+    "science"
+   ],
+   "routes": [
+    "ugc_net",
+    "gate"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Teaching / explaining",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Statistics basics",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "Postgraduate degree, then NET/JRF or PhD. Teach and do research."
+  },
+  {
+   "id": "mba_manager",
+   "title": "Business manager (MBA)",
+   "group": "Study & profession",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "biz",
+    "bank"
+   ],
+   "routes": [
+    "cat"
+   ],
+   "kind": "study",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    },
+    {
+     "skill": "Business & money management",
+     "required": 3
+    }
+   ],
+   "blurb": "MBA through CAT/MAT and similar exams. Careers in sales, operations, finance and HR."
+  },
+  {
+   "id": "gate_engineer",
+   "title": "Engineer in PSU / M.Tech through GATE",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "pcm"
+   ],
+   "interests": [
+    "tech",
+    "govt",
+    "science"
+   ],
+   "routes": [
+    "gate"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Physics & maths (12th level)",
+     "required": 3
+    },
+    {
+     "skill": "Programming (Python/Java/C)",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    },
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    }
+   ],
+   "blurb": "Use a GATE score for M.Tech or for engineer jobs in public sector companies."
+  },
+  {
+   "id": "graduate_teacher",
+   "title": "Graduate / secondary teacher (B.Ed + TET)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "teach",
+    "social",
+    "govt"
+   ],
+   "routes": [
+    "bed",
+    "ctet",
+    "kvs_nvs"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Teaching / explaining",
+     "required": 3
+    },
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Time management & self-study",
+     "required": 3
+    }
+   ],
+   "blurb": "B.Ed after graduation and TET/CTET lets you teach in government and private schools."
+  },
+  {
+   "id": "rural_development_pro",
+   "title": "Rural development / NGO professional",
+   "group": "Private sector job",
+   "level": "graduate",
+   "fields": [
+    "any"
+   ],
+   "interests": [
+    "social",
+    "agri",
+    "govt"
+   ],
+   "routes": [
+    "nrlm",
+    "nabard"
+   ],
+   "kind": "skill",
+   "skills": [
+    {
+     "skill": "Communication & confidence",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    },
+    {
+     "skill": "Leadership & teamwork",
+     "required": 3
+    },
+    {
+     "skill": "Data analysis (Excel/SQL)",
+     "required": 3
+    },
+    {
+     "skill": "Counselling & empathy",
+     "required": 3
+    }
+   ],
+   "blurb": "Work with NGOs, banks and government missions on livelihoods, water, farming and women's groups."
+  },
+  {
+   "id": "nabard_officer",
+   "title": "Rural bank officer (NABARD)",
+   "group": "Government job",
+   "level": "graduate",
+   "fields": [
+    "any",
+    "pcb"
+   ],
+   "interests": [
+    "bank",
+    "agri",
+    "govt"
+   ],
+   "routes": [
+    "nabard"
+   ],
+   "kind": "exam",
+   "skills": [
+    {
+     "skill": "Basic maths & arithmetic",
+     "required": 3
+    },
+    {
+     "skill": "English reading & writing",
+     "required": 3
+    },
+    {
+     "skill": "General awareness / current affairs",
+     "required": 3
+    },
+    {
+     "skill": "Data analysis (Excel/SQL)",
+     "required": 3
+    },
+    {
+     "skill": "Writing & storytelling",
+     "required": 3
+    }
+   ],
+   "blurb": "Officer posts in the bank for agriculture and rural development."
+  }
+ ],
+ "resources": [
+  {
+   "name": "SWAYAM",
+   "url": "https://swayam.gov.in",
+   "use": "Free online courses from Indian universities, with certificates"
+  },
+  {
+   "name": "NPTEL",
+   "url": "https://nptel.ac.in",
+   "use": "Free engineering, science and skills lectures from IITs and IISc"
+  },
+  {
+   "name": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in",
+   "use": "Government skill courses and job-linked training"
+  },
+  {
+   "name": "DIKSHA / NCERT books",
+   "url": "https://diksha.gov.in",
+   "use": "Free school-level lessons and NCERT textbooks (class 6 to 12)"
+  },
+  {
+   "name": "National Career Service (NCS)",
+   "url": "https://www.ncs.gov.in",
+   "use": "Government job search and career counselling"
+  },
+  {
+   "name": "Khan Academy",
+   "url": "https://www.khanacademy.org",
+   "use": "Free maths and science lessons"
+  },
+  {
+   "name": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org",
+   "use": "Free coding and web development courses"
+  },
+  {
+   "name": "British Council LearnEnglish",
+   "url": "https://learnenglish.britishcouncil.org",
+   "use": "Free spoken and written English practice"
+  },
+  {
+   "name": "Krishi Vigyan Kendra (KVK)",
+   "url": "https://kvk.icar.gov.in",
+   "use": "Free farmer and livelihood training in your district"
+  },
+  {
+   "name": "RSETI",
+   "url": "https://www.nirdpr.org.in",
+   "use": "Free self-employment training"
+  },
+  {
+   "name": "ITI / local training centres",
+   "url": "https://dgt.gov.in",
+   "use": "Hands-on trade training"
+  },
+  {
+   "name": "Google Digital Garage / YouTube tutorials",
+   "url": "https://learndigital.withgoogle.com",
+   "use": "Free digital marketing and computer basics lessons"
+  }
+ ],
+ "domains": {
+  "official": [
+   "nta.nic.in",
+   "nta.ac.in",
+   "jeemain.nta.nic.in",
+   "neet.nta.nic.in",
+   "cuet.nta.nic.in",
+   "ugcnet.nta.ac.in",
+   "nchmjee.nta.nic.in",
+   "upsc.gov.in",
+   "ssc.gov.in",
+   "ssc.nic.in",
+   "indianrailways.gov.in",
+   "rrbcdg.gov.in",
+   "rrbapply.gov.in",
+   "ibps.in",
+   "sbi.co.in",
+   "joinindianarmy.nic.in",
+   "joinindiannavy.gov.in",
+   "joinindiancoastguard.cdac.in",
+   "agnipathvayu.cdac.in",
+   "afcat.cdac.in",
+   "aai.aero",
+   "indiapostgdsonline.gov.in",
+   "indiapost.gov.in",
+   "ncs.gov.in",
+   "apprenticeshipindia.gov.in",
+   "pminternship.mca.gov.in",
+   "employmentnews.gov.in",
+   "nabard.org",
+   "kvsangathan.nic.in",
+   "navodaya.gov.in",
+   "ctet.nic.in",
+   "icai.org",
+   "icsi.edu",
+   "icmai.in",
+   "consortiumofnlus.ac.in",
+   "jeeadv.ac.in",
+   "josaa.nic.in",
+   "mcc.nic.in",
+   "dgt.gov.in",
+   "skillindiadigital.gov.in",
+   "msde.gov.in",
+   "ddugky.info",
+   "pmvishwakarma.gov.in",
+   "startupindia.gov.in",
+   "aajeevika.gov.in",
+   "csc.gov.in",
+   "icar.gov.in",
+   "icar.org.in",
+   "kvk.icar.gov.in",
+   "manage.gov.in",
+   "swayam.gov.in",
+   "nptel.ac.in",
+   "mahacet.org",
+   "cetcell.mahacet.org",
+   "nift.ac.in",
+   "nid.edu",
+   "uceed.iitb.ac.in",
+   "iimcat.ac.in",
+   "mudra.org.in",
+   "nirdpr.org.in",
+   "digitalsky.dgca.gov.in",
+   "diksha.gov.in",
+   "ncert.nic.in",
+   "bitsadmission.com",
+   "iimidr.ac.in"
+  ],
+  "cutoff_extra": [
+   "shiksha.com",
+   "careers360.com",
+   "collegedunia.com"
+  ],
+  "jobs_extra": [
+   "internshala.com",
+   "apna.co",
+   "freejobalert.com",
+   "indeed.co.in"
+  ]
+ }
+}
