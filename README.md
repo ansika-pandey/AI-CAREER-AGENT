@@ -1,6 +1,5 @@
 # 🧭 CareerCompass AI - A Personalised Skills-to-Livelihood Guide for Rural Youth
 
-Adaptics Open Innovation Hackathon prototype.
 
 Many young people in villages and small towns finish 10th, 12th or a degree without knowing which exams,
 courses or livelihoods exist, whether they are eligible, or what the next step is. CareerCompass AI gives
